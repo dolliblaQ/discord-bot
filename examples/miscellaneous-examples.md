@@ -213,3 +213,5 @@ message.react("👌");
 ```
 
 This does the same as clicking the disconnect button on a user or bot while they are in a voice channel.
+
+# updated 2021-08-06T12:30:36

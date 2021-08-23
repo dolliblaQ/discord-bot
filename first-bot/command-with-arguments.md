@@ -170,3 +170,5 @@ If you're thinking, "What if I have more than one argument with spaces?", yes th
 ## Going one step further
 
 Now, there's most definitely always room for some optimization, and better code. At this point, "parsing arguments" becomes something you might realize is necessary for _all_ of your commands, and writing "\(command === 'thing'\)" for every command is dull and boring. So, as your next step, consider looking at making [A Basic Command Handler](a-basic-command-handler.md). This **greatly** simplifies the creation of new commands.
+
+# updated 2021-08-23T23:26:25

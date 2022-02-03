@@ -82,3 +82,5 @@ This emits the event that normally triggers when a new member joins a server. So
 What about other events? Let's see. `guildBanAdd` takes 2 parameters: `guild` and `user` , to simulate that a user was banned. So, you could `client.emit("guildBanAdd", message.guild, message.author)` to simulate banning the person sending a message. Again, getting those things \(Guilds and Users\) is in the FAQ.
 
 You can do all this in a "test" command, or you can do what I do: use `eval`. [Check the Eval command](../examples/making-an-eval-command.md) when you're ready to go that route.
+
+# updated 2022-02-03T18:47:56

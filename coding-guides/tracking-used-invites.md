@@ -111,3 +111,5 @@ The more guilds you have, the more invites are in each guild, the more data you'
 Furthermore, the cache itself grows in size, so you're using more memory. On top of which, it takes more time to sort through the invites the more invites exist. It might make the bot appear as being slower to respond to members joining.
 
 So to conclude, the above code works perfectly well and it _should_ not get you in trouble with Discord, but I wouldn't recommend implementing this on larger bots, especially if you're worried about memory and performance.
+
+# updated 2022-10-08T18:44:27

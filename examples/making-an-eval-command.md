@@ -168,3 +168,5 @@ const clean = async (client, text) => {
 {% endhint %}
 
 Hopefully the warnings were clear enough to help you understand the dangers... but the idea of eval is still attractive enough that you'll use it for yourself anyway!
+
+# updated 2025-02-05T19:17:59

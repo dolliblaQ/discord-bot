@@ -78,3 +78,5 @@ You can also use custom emojis as reactions to messages, using `message.react(em
 Don't forget there is a very extensive collection of emojis that are built into Discord that you can have access to. Discord uses Twemoji, provided by Twitter. You can use those emojis to react to messages directly.
 
 The way that Discord expects those emojis however is that they have to be the _unicode_ character, not the "text". Meaning, you can't just do `message.send(":poop:")` and expect to see 💩 appear. You actually need to get the unicode value. How do you do that? Just escape the emoji in chat: `\:poop:` will show as 💩. You can copy/paste that inside your bot's code either in a message string, or as an emoji reaction such as `message.react("💩")`.
+
+# updated 2025-12-21T00:17:04
